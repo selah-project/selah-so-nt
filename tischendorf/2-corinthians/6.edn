@@ -1,0 +1,318 @@
+{:lang :so,
+ :book :2-corinthians,
+ :chapter 6,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "e4e2f9d8e5570790f2f919c59a134537e032972bd9d0feb8a853def17986f0cd"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Συνεργοῦντες" "iskaashanayna"]
+   ["δὲ" "saaxiib"]
+   ["καὶ" "iyo"]
+   ["παρακαλοῦμεν" "barnaamijyeynaynaa"]
+   ["μὴ" "ha"]
+   ["εἰς" "u"]
+   ["κενὸν" "madhan"]
+   ["τὴν" "[art.]"]
+   ["χάριν" "nimcada"]
+   ["τοῦ" "[art.]"]
+   ["θεοῦ" "Ilaahay"]
+   ["δέξασθαι" "aqbasho"]
+   ["ὑμᾶς" "idiin"]],
+  2
+  [["λέγει" "wuxuu leeyahay"]
+   ["γάρ," "waayo"]
+   ["καιρῷ" "waqtigii"]
+   ["δεκτῷ" "la aqbalay"]
+   ["ἐπήκουσά" "waan maqallay"]
+   ["σου" "adiga"]
+   ["καὶ" "iyo"]
+   ["ἐν" "maalinta"]
+   ["ἡμέρᾳ" "badbaadada"]
+   ["σωτηρίας" "waan ku gargaaray"]
+   ["ἐβοήθησά" "adiga"]
+   ["σοι·" "eega"]
+   ["ἰδοὺ" "hadda"]
+   ["νῦν" "waqtigu"]
+   ["καιρὸς" "wanaagsan"]
+   ["εὐπρόσδεκτος," "eega"]
+   ["ἰδοὺ" "hadda"]
+   ["νῦν" "maalmadu"]
+   ["ἡμέρα" "waa"]
+   ["σωτηρίας" "badbaadada"]],
+  3
+  [["μηδεμίαν" "midna"]
+   ["ἐν" "ku"]
+   ["μηδενὶ" "waxba"]
+   ["διδόντες" "siinayna"]
+   ["προσκοπήν," "cidhiidhi"]
+   ["ἵνα" "si"]
+   ["μὴ" "ayan"]
+   ["μωμηθῇ" "laydin la naqashadin"]
+   ["ἡ" "[art.]"]
+   ["διακονία," "adeegga"]],
+  4
+  [["ἀλλ'" "bal"]
+   ["ἐν" "ku"]
+   ["παντὶ" "walba"]
+   ["συνίσταντες" "muujinayna"]
+   ["ἑαυτοὺς" "naftayada"]
+   ["ὡς" "sida"]
+   ["θεοῦ" "Ilaahay"]
+   ["διάκονοι," "adeegayaal"]
+   ["ἐν" "ku"]
+   ["ὑπομονῇ" "samarkin"]
+   ["πολλῇ," "badan"]
+   ["ἐν" "ku"]
+   ["θλίψεσιν," "cudurro"]
+   ["ἐν" "ku"]
+   ["ἀνάγκαις," "dhibaatooyin"]
+   ["ἐν" "ku"]
+   ["στενοχωρίαις," "cidhiidhi"]],
+  5
+  [["ἐν" "ku"]
+   ["πληγαῖς," "dhaawacmo"]
+   ["ἐν" "ku"]
+   ["φυλακαῖς," "xabsiyada"]
+   ["ἐν" "ku"]
+   ["ἀκαταστασίαις," "argagax"]
+   ["ἐν" "ku"]
+   ["κόποις," "hawlo"]
+   ["ἐν" "ku"]
+   ["ἀγρυπνίαις," "hurudda la'da"]
+   ["ἐν" "ku"]
+   ["νηστείαις," "soonmo"]],
+  6
+  [["ἐν" "ku"]
+   ["ἁγνότητι," "daahirnimo"]
+   ["ἐν" "ku"]
+   ["γνώσει," "garasho"]
+   ["ἐν" "ku"]
+   ["μακροθυμίᾳ," "samir"]
+   ["ἐν" "ku"]
+   ["χρηστότητι," "wanaagnimo"]
+   ["ἐν" "ku"]
+   ["πνεύματι" "Ruuxa"]
+   ["ἁγίῳ," "quduuska ah"]
+   ["ἐν" "ku"]
+   ["ἀγάπῃ" "jacayl"]
+   ["ἀνυποκρίτῳ," "been-abiir ah"]],
+  7
+  [["ἐν" "ku"]
+   ["λόγῳ" "hadal"]
+   ["ἀληθείας," "xaq"]
+   ["ἐν" "ku"]
+   ["δυνάμει" "amul"]
+   ["θεοῦ·" "Ilaahay"]
+   ["διὰ" "iyada oo loo marayo"]
+   ["τῶν" "[art.]"]
+   ["ὅπλων" "qoriyada"]
+   ["τῆς" "[art.]"]
+   ["δικαιοσύνης" "cadaaladda"]
+   ["τῶν" "[art.]"]
+   ["δεξιῶν" "midigta"]
+   ["καὶ" "iyo"]
+   ["ἀριστερῶν," "bidixda"]],
+  8
+  [["διὰ" "iyada oo loo marayo"]
+   ["δόξης" "sharaf"]
+   ["καὶ" "iyo"]
+   ["ἀτιμίας," "dulmi"]
+   ["διὰ" "iyada oo loo marayo"]
+   ["δυσφημίας" "caay"]
+   ["καὶ" "iyo"]
+   ["εὐφημίας·" "ammaan"]
+   ["ὡς" "sida"]
+   ["πλάνοι" "khayaaliyo"]
+   ["καὶ" "iyo"]
+   ["ἀληθεῖς," "run sheegayaal"]],
+  9
+  [["ὡς" "sida"]
+   ["ἀγνοούμενοι" "aan la garanayn"]
+   ["καὶ" "iyo"]
+   ["ἐπιγινωσκόμενοι," "la garanayaa"]
+   ["ὡς" "sida"]
+   ["ἀποθνῄσκοντες" "dhimayay"]
+   ["καὶ" "iyo"]
+   ["ἰδοὺ" "eega"]
+   ["ζῶμεν," "waan noolnahay"]
+   ["ὡς" "sida"]
+   ["παιδευόμενοι" "lagu ciqaabayay"]
+   ["καὶ" "iyo"]
+   ["μὴ" "aan"]
+   ["θανατούμενοι," "layn"]],
+  10
+  [["ὡς" "sida"]
+   ["λυπούμενοι" "murugo qabay"]
+   ["ἀεὶ" "had iyo jeer"]
+   ["δὲ" "saaxiib"]
+   ["χαίροντες," "faraxsan"]
+   ["ὡς" "sida"]
+   ["πτωχοὶ" "sabirro"]
+   ["πολλοὺς" "dad badan"]
+   ["δὲ" "saaxiib"]
+   ["πλουτίζοντες," "hodminayna"]
+   ["ὡς" "sida"]
+   ["μηδὲν" "waxba"]
+   ["ἔχοντες" "lahayn"]
+   ["καὶ" "iyo"]
+   ["πάντα" "wixii dhan"]
+   ["κατέχοντες." "haysanayna"]],
+  11
+  [["Τὸ" "[art.]"]
+   ["στόμα" "af"]
+   ["ἡμῶν" "keenna"]
+   ["ἀνέῳγεν" "wuu furay"]
+   ["πρὸς" "u"]
+   ["ὑμᾶς," "idiin"]
+   ["Κορίνθιοι," "Korintaan"]
+   ["ἡ" "[art.]"]
+   ["καρδία" "qalbiga"]
+   ["ἡμῶν" "keenna"]
+   ["πεπλάτυνται·" "wuu ballaadhmay"]],
+  12
+  [["οὐ" "ma"]
+   ["στενοχωρεῖσθε" "laydin cufay"]
+   ["ἐν" "gudaheenna"]
+   ["ἡμῖν," "naga"]
+   ["στενοχωρεῖσθε" "laydin cufay"]
+   ["δὲ" "se"]
+   ["ἐν" "ku"]
+   ["τοῖς" "[art.]"]
+   ["σπλάγχνοις" "dhexdaha"]
+   ["ὑμῶν·" "idiin"]],
+  13
+  [["τὴν" "[art.]"]
+   ["δὲ" "se"]
+   ["αὐτὴν" "isagoo"]
+   ["ἀντιμισθίαν," "abaalmarin la mid ah"]
+   ["ὡς" "sida"]
+   ["τέκνοις" "carruurta"]
+   ["λέγω," "waxaan idinku leeyahay"]
+   ["πλατύνθητε" "ballaadhmaan"]
+   ["καὶ" "iyo"]
+   ["ὑμεῖς." "adiga"]],
+  14
+  [["Μὴ" "ha"]
+   ["γίνεσθε" "noqonina"]
+   ["ἑτεροζυγοῦντες" "wata qolo la aan"]
+   ["ἀπίστοις·" "rumaysad la'aan"]
+   ["τίς" "yaa"]
+   ["γὰρ" "waa"]
+   ["μετοχὴ" "wadaagasho"]
+   ["δικαιοσύνῃ" "cadaalad"]
+   ["καὶ" "iyo"]
+   ["ἀνομίᾳ;" "sharcigoo-la'-aad"]
+   ["ἢ" "mise"]
+   ["τίς" "yaa"]
+   ["κοινωνία" "wadaagasho"]
+   ["φωτὶ" "ifa"]
+   ["πρὸς" "iyo"]
+   ["σκότος;" "mugdi"]],
+  15
+  [["τίς" "yaa"]
+   ["δὲ" "se"]
+   ["συμφώνησις" "israac"]
+   ["Χριστοῦ" "Masiix"]
+   ["πρὸς" "iyo"]
+   ["Βελιάρ," "Belyaar"]
+   ["ἢ" "mise"]
+   ["τίς" "yaa"]
+   ["μερὶς" "qayb"]
+   ["πιστῷ" "rumaysan"]
+   ["μετὰ" "la"]
+   ["ἀπίστου;" "rumaysad la'aan"]],
+  16
+  [["τίς" "yaa"]
+   ["δὲ" "se"]
+   ["συνκατάθεσις" "raacis"]
+   ["ναῷ" "macbadka"]
+   ["θεοῦ" "Ilaah"]
+   ["μετὰ" "la"]
+   ["εἰδώλων;" "sanamyo"]
+   ["ἡμεῖς" "annaga"]
+   ["γὰρ" "waa"]
+   ["ναὸς" "macbadka"]
+   ["θεοῦ" "Ilaah"]
+   ["ἐσμεν" "nahay"]
+   ["ζῶντος·" "nool"]
+   ["καθὼς" "sida"]
+   ["εἶπεν" "uu yidhi"]
+   ["ὁ" "[art.]"]
+   ["θεὸς" "Ilaah"]
+   ["ὅτι" "in"]
+   ["ἐνοικήσω" "waxaan degganaan doonaa"]
+   ["ἐν" "ku"]
+   ["αὐτοῖς" "gudahooda"]
+   ["καὶ" "iyo"]
+   ["ἐνπεριπατήσω," "waxaan ku socod doonaa"]
+   ["καὶ" "iyo"]
+   ["ἔσομαι" "waxaan noqon doonaa"]
+   ["αὐτῶν" "iyaga"]
+   ["θεός," "Ilaah"]
+   ["καὶ" "iyo"]
+   ["αὐτοὶ" "iyagu"]
+   ["ἔσονταί" "waxay noqon doonaan"]
+   ["μου" "aniga"]
+   ["λαός." "qolo"]],
+  17
+  [["Διὸ" "sidaas darteed"]
+   ["ἐξέλθατε" "ka baxa"]
+   ["ἐκ" "ka"]
+   ["μέσου" "dhexdooda"]
+   ["αὐτῶν" "iyaga"]
+   ["καὶ" "iyo"]
+   ["ἀφορίσθητε," "kala go'a"]
+   ["λέγει" "wuxuu yidhi"]
+   ["κύριος," "Rabbiga"]
+   ["καὶ" "iyo"]
+   ["ἀκαθάρτου" "wasakhda"]
+   ["μὴ" "ha"]
+   ["ἅπτεσθε·" "taabanna"]
+   ["κἀγὼ" "aniguna"]
+   ["εἰσδέξομαι" "waan idin aqbalin doonaa"]
+   ["ὑμᾶς," "idiin"]],
+  18
+  [["καὶ" "oo"]
+   ["ἔσομαι" "waxaan noqon doonaa"]
+   ["ὑμῖν" "idiin"]
+   ["εἰς" "ah"]
+   ["πατέρα," "aabe"]
+   ["καὶ" "iyo"]
+   ["ὑμεῖς" "adigu"]
+   ["ἔσεσθέ" "waxaad noqon doontaan"]
+   ["μοι" "ii"]
+   ["εἰς" "ah"]
+   ["υἱοὺς" "wiilal"]
+   ["καὶ" "iyo"]
+   ["θυγατέρας," "gabadho"]
+   ["λέγει" "wuxuu yidhi"]
+   ["κύριος" "Rabbiga"]
+   ["παντοκράτωρ." "Adkaadaha dhammaanteed"]]}}

@@ -1,0 +1,239 @@
+{:lang :so,
+ :book :1-corinthians,
+ :chapter 13,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ἐὰν" "haddii"]
+   ["ταῖς" "[art.]"]
+   ["γλώσσαις" "luqadaha"]
+   ["τῶν" "[art.]"]
+   ["ἀνθρώπων" "dadka"]
+   ["λαλῶ" "hadlo"]
+   ["καὶ" "iyo"]
+   ["τῶν" "[art.]"]
+   ["ἀγγέλων," "malaa'igta"]
+   ["ἀγάπην" "jacayl"]
+   ["δὲ" "se"]
+   ["μὴ" "aan"]
+   ["ἔχω," "lahayn"]
+   ["γέγονα" "waxaan noqday"]
+   ["χαλκὸς" "bir"]
+   ["ἠχῶν" "dheri"]
+   ["ἢ" "ama"]
+   ["κύμβαλον" "shaar"]
+   ["ἀλαλάζον." "sanqadha"]],
+  2
+  [["καὶ" "iyo"]
+   ["ἐὰν" "haddii"]
+   ["ἔχω" "aan qabo"]
+   ["προφητείαν" "nebinnimada"]
+   ["καὶ" "iyo"]
+   ["εἰδῶ" "aan garo"]
+   ["τὰ" "[art.]"]
+   ["μυστήρια" "asxaaraha"]
+   ["πάντα" "dhan"]
+   ["καὶ" "iyo"]
+   ["πᾶσαν" "dhammaan"]
+   ["τὴν" "[art.]"]
+   ["γνῶσιν," "garashada"]
+   ["καὶ" "iyo"]
+   ["ἐὰν" "haddii"]
+   ["ἔχω" "aan qabo"]
+   ["πᾶσαν" "dhammaan"]
+   ["τὴν" "[art.]"]
+   ["πίστιν" "iimaanka"]
+   ["ὥστε" "si aad u"]
+   ["ὄρη" "buuraha"]
+   ["μεθιστάναι," "guurto"]
+   ["ἀγάπην" "jacayl"]
+   ["δὲ" "se"]
+   ["μὴ" "aan"]
+   ["ἔχω," "lahayn"]
+   ["οὐθέν" "waxba"]
+   ["εἰμι." "ahay"]],
+  3
+  [["καὶ" "iyo"]
+   ["ἐὰν" "haddii"]
+   ["ψωμίσω" "aan quudiyo"]
+   ["πάντα" "dhammaan"]
+   ["τὰ" "[art.]"]
+   ["ὑπάρχοντά" "waxa jira"]
+   ["μου," "kaygi"]
+   ["καὶ" "iyo"]
+   ["ἐὰν" "haddii"]
+   ["παραδῶ" "aan dhiibo"]
+   ["τὸ" "[art.]"]
+   ["σῶμά" "jidhka"]
+   ["μου" "kaygi"]
+   ["ἵνα" "si aan u"]
+   ["καυθήσομαι," "gubo"]
+   ["ἀγάπην" "jacayl"]
+   ["δὲ" "se"]
+   ["μὴ" "aan"]
+   ["ἔχω," "lahayn"]
+   ["οὐθὲν" "waxba"]
+   ["ὠφελοῦμαι." "aan aan anfaco"]],
+  4
+  [["ἡ" "[art.]"]
+   ["ἀγάπη" "jacaylka"]
+   ["μακροθυμεῖ," "wuu samir-taabtaa"]
+   ["χρηστεύεται" "wuu wanaagsan yahay"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη," "jacaylka"]
+   ["οὐ" "ma"]
+   ["ζηλοῖ," "hasdo"]
+   ["ἡ" "[art.]"]
+   ["ἀγάπη" "jacaylka"]
+   ["οὐ" "ma"]
+   ["περπερεύεται," "is-laweynayo"]
+   ["οὐ" "ma"]
+   ["φυσιοῦται," "is-kibri"]],
+  5
+  [["οὐκ" "ma"]
+   ["ἀσχημονεῖ," "xun falayo"]
+   ["οὐ" "ma"]
+   ["ζητεῖ" "doondoonayo"]
+   ["τὰ" "[art.]"]
+   ["ἑαυτῆς," "keeda"]
+   ["οὐ" "ma"]
+   ["παροξύνεται," "caroodayo"]
+   ["οὐ" "ma"]
+   ["λογίζεται" "tiriyo"]
+   ["τὸ" "[art.]"]
+   ["κακόν," "xumida"]],
+  6
+  [["οὐ" "ma"]
+   ["χαίρει" "faraxayo"]
+   ["ἐπὶ" "ku"]
+   ["τῇ" "[art.]"]
+   ["ἀδικίᾳ," "gar-darrada"]
+   ["συνχαίρει" "waa la farxo"]
+   ["δὲ" "se"]
+   ["τῇ" "[art.]"]
+   ["ἀληθείᾳ·" "runta"]],
+  7
+  [["πάντα" "dhammaan"]
+   ["στέγει," "dul-martaa"]
+   ["πάντα" "dhammaan"]
+   ["πιστεύει," "rumaysta"]
+   ["πάντα" "dhammaan"]
+   ["ἐλπίζει," "sugta"]
+   ["πάντα" "dhammaan"]
+   ["ὑπομένει." "samranaa"]],
+  8
+  [["Ἡ" "[art.]"]
+   ["ἀγάπη" "jacaylku"]
+   ["οὐδέποτε" "waligaa ma"]
+   ["πίπτει·" "dhaca"]
+   ["εἴτε" "haddii"]
+   ["δὲ" "se"]
+   ["προφητεῖαι," "nebinnooyinka"]
+   ["καταργηθήσονται·" "waa la joojin doonaa"]
+   ["εἴτε" "haddii"]
+   ["γλῶσσαι," "luqadaha"]
+   ["παύσονται·" "way joojmi doonaan"]
+   ["εἴτε" "haddii"]
+   ["γνῶσις," "garashadu"]
+   ["καταργηθήσεται." "waa la joojin doonaa"]],
+  9
+  [["ἐκ" "qayb"]
+   ["μέρους" "ah"]
+   ["γὰρ" "waayo"]
+   ["γινώσκομεν" "waxaan garannaa"]
+   ["καὶ" "iyo"]
+   ["ἐκ" "qayb"]
+   ["μέρους" "ah"]
+   ["προφητεύομεν·" "waxaan nebinnaynaa"]],
+  10
+  [["ὅταν" "marka"]
+   ["δὲ" "se"]
+   ["ἔλθῃ" "yimaado"]
+   ["τὸ" "[art.]"]
+   ["τέλειον," "kan buuxa"]
+   ["τὸ" "[art.]"]
+   ["ἐκ" "qayb"]
+   ["μέρους" "ah"]
+   ["καταργηθήσεται." "waa la joojin doonaa"]],
+  11
+  [["ὅτε" "markii"]
+   ["ἤμην" "aan ahayn"]
+   ["νήπιος," "cunug"]
+   ["ἐλάλουν" "aan u hadlayay"]
+   ["ὡς" "sida"]
+   ["νήπιος," "cunug"]
+   ["ἐφρόνουν" "aan ka fekerayay"]
+   ["ὡς" "sida"]
+   ["νήπιος," "cunug"]
+   ["ἐλογιζόμην" "aan tirsaday"]
+   ["ὡς" "sida"]
+   ["νήπιος·" "cunug"]
+   ["ὅτε" "markii"]
+   ["γέγονα" "aan noqday"]
+   ["ἀνήρ," "nin"]
+   ["κατήργηκα" "aan ka tirtiray"]
+   ["τὰ" "waxaas"]
+   ["τοῦ" "ee"]
+   ["νηπίου." "cunuga"]],
+  12
+  [["βλέπομεν" "waannu arkaynaa"]
+   ["γὰρ" "waayo"]
+   ["ἄρτι" "hadda"]
+   ["δι'" "olol"]
+   ["ἐσόπτρου" "muraayad"]
+   ["ἐν" "gudaheeda"]
+   ["αἰνίγματι," "mukhaataro"]
+   ["τότε" "haalintaas"]
+   ["δὲ" "se"]
+   ["πρόσωπον" "weji"]
+   ["πρὸς" "uggu"]
+   ["πρόσωπον·" "weji"]
+   ["ἄρτι" "hadda"]
+   ["γινώσκω" "waan aqoonaa"]
+   ["ἐκ" "qayb"]
+   ["μέρους," "qayb ahaan"]
+   ["τότε" "haalintaas"]
+   ["δὲ" "se"]
+   ["ἐπιγνώσομαι" "waan si fiican u aqoon doonaa"]
+   ["καθὼς" "sidii"]
+   ["καὶ" "oo"]
+   ["ἐπεγνώσθην." "aan la aqoon"]],
+  13
+  [["νυνὶ" "hadda"]
+   ["δὲ" "se"]
+   ["μένει" "waxay sii joogaan"]
+   ["πίστις," "iimaan"]
+   ["ἐλπίς," "rabitaan"]
+   ["ἀγάπη," "jacayl"]
+   ["τὰ" "-ka"]
+   ["τρία" "saddex"]
+   ["ταῦτα·" "kuwan"]
+   ["μείζων" "ka weyn"]
+   ["δὲ" "se"]
+   ["τούτων" "kuwan"]
+   ["ἡ" "-ta"]
+   ["ἀγάπη." "jacaylka"]]}}
